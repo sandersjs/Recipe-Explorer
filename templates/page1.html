@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Recipe List</h2>
+<ul class="list-group">
+    {% for r in recipes %}
+        <li class="list-group-item">
+            <strong>{{ r.name }}</strong><br>
+            <em>Ingredients:</em> {{ r.ingredients }}<br>
+            <em>Instructions:</em> {{ r.instructions }}
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}

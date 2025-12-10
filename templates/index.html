@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Recipe Explorer</h1>
+<p>Discover new recipes and share your favorites!</p>
+<ul class="list-group">
+    {% for r in recipes %}
+        <li class="list-group-item">{{ r.name }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
